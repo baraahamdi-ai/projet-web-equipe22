@@ -155,7 +155,7 @@ h1, h2, h3, h4 {
   padding: 2rem;
   background-image:
     linear-gradient(rgba(15, 17, 21, 0.72), rgba(29, 53, 87, 0.78)),
-    url("../images/banniere.jpg");
+    url("../images/banniere.png");
   background-size: cover;
   background-position: center;
 }
