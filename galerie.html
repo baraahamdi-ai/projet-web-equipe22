@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie - PowerLab</title>
+
+  <!-- Google Fonts (Oswald et Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Feuille de style externe -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- En-tête commun à toutes les pages -->
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span>PowerLab</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html" class="actif">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Galerie photos avec <figure> et <figcaption> -->
+    <section class="section container">
+      <h1 class="section-titre">Galerie PowerLab</h1>
+      <p class="section-sous-titre">Nos produits en situation, nos séances d'entraînement et notre univers.</p>
+
+      <div class="grille-galerie">
+        <figure class="galerie-item">
+          <img src="images/whey.png" alt="Préparation d'un shaker de Whey Isolate après l'entraînement">
+          <figcaption>Préparation post-entraînement — Whey Isolate</figcaption>
+        </figure>
+
+        <figure class="galerie-item">
+          <img src="images/creatine.png" alt="Séance de musculation intensive avec haltères">
+          <figcaption>Focus &amp; force sur chaque série</figcaption>
+        </figure>
+
+        <figure class="galerie-item">
+          <img src="images/preworkout.png" alt="Pot de Créatine Monohydrate avec dosette">
+          <figcaption>Créatine Monohydrate pure et micronisée</figcaption>
+        </figure>
+
+        <figure class="galerie-item">
+          <img src="images/bcca.png" alt="Athlète s'entraînant à la salle de sport">
+          <figcaption>Régularité et progression au quotidien</figcaption>
+        </figure>
+
+        <figure class="galerie-item">
+          <img src="images/gainer.png" alt="Assortiment de compléments alimentaires PowerLab">
+          <figcaption>La gamme complète PowerLab</figcaption>
+        </figure>
+
+        <figure class="galerie-item">
+          <img src="images/shaker.jpg" alt="Shaker noir et sangles de tirage sur un banc">
+          <figcaption>Accessoires durables pour la salle</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section Vidéo -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-titre">L'univers PowerLab en vidéo</h2>
+        <p class="section-sous-titre">Découvrez une séance type et nos conseils d'utilisation.</p>
+
+        <div class="media-wrapper">
+          <!-- Remplacez l'URL YouTube par celle de votre choix -->
+          <iframe
+            src="https://youtu.be/PM8kiHcAD7Q?si=NnVAyZjDrGjzNB_g"
+            title="Présentation vidéo PowerLab"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page commun à toutes les pages -->
+  <footer class="site-footer">
+    <div class="container grille-footer">
+      <div>
+        <h4>PowerLab</h4>
+        <p>Nutrition sportive et compléments pour la performance.</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Produits</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+21620000000">+216 20 000 000</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PowerLab — Projet Web L2BC ESEN.</p>
+  </footer>
+
+  <!-- Script externe -->
+  <script src="js/script.js"></script>
+</body>
+</html>

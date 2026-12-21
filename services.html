@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produits - PowerLab</title>
+
+  <!-- Google Fonts (Oswald et Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Feuille de style externe -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- En-tête commun à toutes les pages -->
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span>PowerLab</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html" class="actif">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Catalogue des produits -->
+    <section class="section container">
+      <h1 class="section-titre">Nos Produits</h1>
+      <p class="section-sous-titre">Compléments alimentaires et accessoires conçus pour accompagner vos objectifs sportifs.</p>
+
+      <div class="grille-cartes">
+        <!-- Produit 1 -->
+        <article id="whey" class="carte">
+          <img src="images/whey.png" alt="Pot de Whey Isolate Pure goût chocolat">
+          <div class="carte-contenu">
+            <h3>Whey Isolate Pure</h3>
+            <p>27g de protéines par dose, faible en sucres et assimilation rapide après l'entraînement.</p>
+            <p class="prix">145 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+
+        <!-- Produit 2 -->
+        <article id="creatine" class="carte">
+          <img src="images/creatine.png" alt="Pot de Créatine Monohydrate 300g">
+          <div class="carte-contenu">
+            <h3>Créatine Monohydrate</h3>
+            <p>Poudre micronisée 100 % pure pour soutenir la force explosive sur les séries courtes.</p>
+            <p class="prix">85 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+
+        <!-- Produit 3 -->
+        <article id="preworkout" class="carte">
+          <img src="images/preworkout.png" alt="Pot de booster Pre-Workout Ignite">
+          <div class="carte-contenu">
+            <h3>Pre-Workout Ignite</h3>
+            <p>Formule conçue pour la concentration et l'énergie avant les séances intenses.</p>
+            <p class="prix">110 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+
+        <!-- Produit 4 -->
+        <article id="bcaa" class="carte">
+          <img src="images/bcca.png" alt="Pot de BCAA 2:1:1 saveur fruits rouges">
+          <div class="carte-contenu">
+            <h3>BCAA / EAA Recovery</h3>
+            <p>Acides aminés essentiels à consommer pendant la séance pour limiter la fatigue musculaire.</p>
+            <p class="prix">95 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+
+        <!-- Produit 5 -->
+        <article id="gainer" class="carte">
+          <img src="images/gainer.png" alt="Sac de Mass Gainer PowerLab 3kg">
+          <div class="carte-contenu">
+            <h3>Mass Gainer Pro</h3>
+            <p>Mélange équilibré de protéines et de glucides complexes pour faciliter la prise de masse.</p>
+            <p class="prix">165 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+
+        <!-- Produit 6 -->
+        <article id="shaker" class="carte">
+          <img src="images/shaker.jpg" alt="Shaker noir PowerLab 700ml sans BPA">
+          <div class="carte-contenu">
+            <h3>Shaker &amp; Sangles</h3>
+            <p>Shaker étanche 700 ml avec grille anti-grumeaux et sangles de tirage renforcées.</p>
+            <p class="prix">35 DT</p>
+            <a href="contact.html" class="btn btn-principal">Commander</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tableau comparatif des produits -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-titre">Tableau comparatif &amp; dosages</h2>
+        <p class="section-sous-titre">Un aperçu rapide pour choisir le complément adapté à votre routine.</p>
+
+        <div class="section-tableau">
+          <div class="tableau-responsive">
+            <table class="tableau-resultats">
+              <thead>
+                <tr>
+                  <th>Produit</th>
+                  <th>Format</th>
+                  <th>Dose conseillée</th>
+                  <th>Moment de prise</th>
+                  <th>Objectif principal</th>
+                  <th>Prix</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Whey Isolate Pure</strong></td>
+                  <td>1 kg</td>
+                  <td>30 g</td>
+                  <td>Après l'entraînement</td>
+                  <td>Récupération &amp; muscle</td>
+                  <td>145 DT</td>
+                </tr>
+                <tr>
+                  <td><strong>Créatine Monohydrate</strong></td>
+                  <td>300 g</td>
+                  <td>5 g</td>
+                  <td>Tous les jours (après séance)</td>
+                  <td>Force &amp; explosivité</td>
+                  <td>85 DT</td>
+                </tr>
+                <tr>
+                  <td><strong>Pre-Workout Ignite</strong></td>
+                  <td>350 g</td>
+                  <td>12 g</td>
+                  <td>20 min avant la séance</td>
+                  <td>Énergie &amp; focus</td>
+                  <td>110 DT</td>
+                </tr>
+                <tr>
+                  <td><strong>BCAA / EAA Recovery</strong></td>
+                  <td>400 g</td>
+                  <td>10 g</td>
+                  <td>Pendant l'entraînement</td>
+                  <td>Endurance musculaire</td>
+                  <td>95 DT</td>
+                </tr>
+                <tr>
+                  <td><strong>Mass Gainer Pro</strong></td>
+                  <td>3 kg</td>
+                  <td>100 g</td>
+                  <td>En collation / post-séance</td>
+                  <td>Prise de masse</td>
+                  <td>165 DT</td>
+                </tr>
+                <tr>
+                  <td><strong>Shaker &amp; Sangles</strong></td>
+                  <td>700 ml / paire</td>
+                  <td>—</td>
+                  <td>À chaque séance</td>
+                  <td>Pratique &amp; confort</td>
+                  <td>35 DT</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page commun à toutes les pages -->
+  <footer class="site-footer">
+    <div class="container grille-footer">
+      <div>
+        <h4>PowerLab</h4>
+        <p>Nutrition sportive et compléments pour la performance.</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Produits</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+21620000000">+216 20 000 000</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PowerLab — Projet Web L2BC ESEN.</p>
+  </footer>
+
+  <!-- Script externe -->
+  <script src="js/script.js"></script>
+</body>
+</html>

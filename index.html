@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerLab - Nutrition Sportive & Compléments</title>
+
+  <!-- Google Fonts (2 polices maximum : Oswald et Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Feuille de style externe -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- En-tête commun à toutes les pages -->
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span>PowerLab</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" class="actif">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Bannière principale -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Repoussez vos limites avec PowerLab</h1>
+        <p>Des compléments purs, dosés avec précision et testés pour accompagner chaque séance d'entraînement.</p>
+        <a href="services.html" class="btn btn-principal">Découvrir nos produits</a>
+      </div>
+    </section>
+
+    <!-- Produits phares -->
+    <section id="bestsellers" class="section container">
+      <h2 class="section-titre">Nos best-sellers</h2>
+      <p class="section-sous-titre">Les essentiels plébiscités par nos athlètes.</p>
+
+      <div class="grille-cartes">
+        <article class="carte">
+          <img src="images/whey.png" alt="Pot de Whey Isolate goût chocolat">
+          <div class="carte-contenu">
+            <h3>Whey Isolate Pure</h3>
+            <p>27g de protéines par dose, faible teneur en sucres et assimilation rapide après l'effort.</p>
+            <p class="prix">145 DT</p>
+            <a href="services.html#whey" class="btn btn-secondaire">Voir le détail</a>
+          </div>
+        </article>
+
+        <article class="carte">
+          <img src="images/creatine.png" alt="Pot de Créatine Monohydrate">
+          <div class="carte-contenu">
+            <h3>Créatine Monohydrate</h3>
+            <p>100 % pure pour soutenir la force explosive et l'intensité sur vos séries courtes.</p>
+            <p class="prix">85 DT</p>
+            <a href="services.html#creatine" class="btn btn-secondaire">Voir le détail</a>
+          </div>
+        </article>
+
+        <article class="carte">
+          <img src="images/preworkout.png" alt="Pot de booster Pre-Workout">
+          <div class="carte-contenu">
+            <h3>Pre-Workout Ignite</h3>
+            <p>Formule conçue pour la concentration, le congestionnement et l'énergie avant la séance.</p>
+            <p class="prix">110 DT</p>
+            <a href="services.html#preworkout" class="btn btn-secondaire">Voir le détail</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Nos engagements -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-titre">Pourquoi choisir PowerLab ?</h2>
+        <div class="grille-avantages">
+          <article class="avantage">
+            <i class="fa-solid fa-flask"></i>
+            <h3>Qualité contrôlée</h3>
+            <p>Formules transparentes, sans sucres ajoutés ni ingrédients cachés.</p>
+          </article>
+
+          <article class="avantage">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Livraison rapide</h3>
+            <p>Expédition partout en Tunisie sous 24h à 48h ouvrables.</p>
+          </article>
+
+          <article class="avantage">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+            <h3>Paiement à la livraison</h3>
+            <p>Commandez en toute confiance et réglez directement à la réception.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Témoignage -->
+    <section class="section container">
+      <blockquote class="citation">
+        « Depuis que j'ai intégré la Whey Isolate et la créatine PowerLab à ma routine, ma récupération et ma régularité à la salle se sont nettement améliorées. »
+        <footer>— Youssef M., coach sportif</footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <!-- Pied de page commun à toutes les pages -->
+  <footer class="site-footer">
+    <div class="container grille-footer">
+      <div>
+        <h4>PowerLab</h4>
+        <p>Nutrition sportive et compléments pour la performance.</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Produits</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+21620000000">+216 20 000 000</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PowerLab — Projet Web L2BC ESEN.</p>
+  </footer>
+
+  <!-- Script externe -->
+  <script src="js/script.js"></script>
+</body>
+</html>

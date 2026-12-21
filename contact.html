@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - PowerLab</title>
+
+  <!-- Google Fonts (Oswald et Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Feuille de style externe -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- En-tête commun à toutes les pages -->
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span>PowerLab</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- En-tête de la page Contact -->
+    <section class="section container">
+      <h1 class="section-titre">Contactez PowerLab</h1>
+      <p class="section-sous-titre">Une question sur nos compléments, une commande ou un conseil nutritionnel ? Écrivez-nous.</p>
+
+      <!-- Coordonnées rapides -->
+      <div class="grille-avantages" style="margin-bottom: 3rem;">
+        <article class="avantage">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>E-mail</h3>
+          <p><a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        </article>
+
+        <article class="avantage">
+          <i class="fa-solid fa-phone"></i>
+          <h3>Téléphone</h3>
+          <p><a href="tel:+21620000000">+216 20 000 000</a></p>
+        </article>
+
+        <article class="avantage">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Adresse</h3>
+          <p>Avenue Habib Bourguiba, Tunis</p>
+        </article>
+      </div>
+
+      <!-- Formulaire complet validé par js/script.js -->
+      <section class="section-formulaire">
+        <h2>Formulaire de contact / Demande</h2>
+
+        <form id="formContact" novalidate>
+          <!-- Nom et Prénom -->
+          <div class="groupe-ligne">
+            <div class="champ-groupe">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" name="nom" placeholder="Ex : Ben Ali" required>
+              <span id="erreurNom" class="message-erreur"></span>
+            </div>
+
+            <div class="champ-groupe">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" name="prenom" placeholder="Ex : Youssef" required>
+              <span id="erreurPrenom" class="message-erreur"></span>
+            </div>
+          </div>
+
+          <!-- E-mail et Téléphone -->
+          <div class="groupe-ligne">
+            <div class="champ-groupe">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="exemple@site.com" required>
+              <span id="erreurEmail" class="message-erreur"></span>
+            </div>
+
+            <div class="champ-groupe">
+              <label for="telephone">Téléphone (8 chiffres) *</label>
+              <input type="tel" id="telephone" name="telephone" placeholder="Ex : 20123456" required>
+              <span id="erreurTelephone" class="message-erreur"></span>
+            </div>
+          </div>
+
+          <!-- Date de naissance -->
+          <div class="champ-groupe">
+            <label for="date">Date de naissance *</label>
+            <input type="date" id="date" name="date" required>
+            <span id="erreurDate" class="message-erreur"></span>
+          </div>
+
+          <!-- Genre (boutons radio) -->
+          <div class="champ-groupe">
+            <span class="label-groupe">Genre *</span>
+            <div class="options-ligne">
+              <label class="option-inline">
+                <input type="radio" name="genre" value="Homme"> Homme
+              </label>
+              <label class="option-inline">
+                <input type="radio" name="genre" value="Femme"> Femme
+              </label>
+            </div>
+            <span id="erreurGenre" class="message-erreur"></span>
+          </div>
+
+          <!-- Centres d'intérêt (cases à cocher) -->
+          <div class="champ-groupe">
+            <span class="label-groupe">Objectifs / Centres d'intérêt *</span>
+            <div class="options-ligne">
+              <label class="option-inline">
+                <input type="checkbox" name="interets" value="Prise de masse"> Prise de masse
+              </label>
+              <label class="option-inline">
+                <input type="checkbox" name="interets" value="Sèche"> Sèche
+              </label>
+              <label class="option-inline">
+                <input type="checkbox" name="interets" value="Force"> Force
+              </label>
+              <label class="option-inline">
+                <input type="checkbox" name="interets" value="Endurance"> Endurance
+              </label>
+            </div>
+            <span id="erreurInterets" class="message-erreur"></span>
+          </div>
+
+          <!-- Message -->
+          <div class="champ-groupe">
+            <label for="message">Message (10 à 300 caractères) *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Décrivez votre objectif ou votre question..." required></textarea>
+            <span id="erreurMessage" class="message-erreur"></span>
+          </div>
+
+          <button type="submit" class="btn btn-principal">Envoyer la demande</button>
+        </form>
+      </section>
+
+      <!-- Tableau d'affichage des résultats validés -->
+      <section class="section-tableau">
+        <h2>Demandes enregistrées</h2>
+        <div class="tableau-responsive">
+          <table class="tableau-resultats">
+            <thead>
+              <tr>
+                <th>Nom complet</th>
+                <th>E-mail</th>
+                <th>Téléphone</th>
+                <th>Date de naissance</th>
+                <th>Genre</th>
+                <th>Intérêts</th>
+                <th>Message</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="tableResultats">
+              <!-- Les lignes validées seront ajoutées ici par JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Pied de page commun à toutes les pages -->
+  <footer class="site-footer">
+    <div class="container grille-footer">
+      <div>
+        <h4>PowerLab</h4>
+        <p>Nutrition sportive et compléments pour la performance.</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Produits</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+21620000000">+216 20 000 000</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PowerLab — Projet Web L2BC ESEN.</p>
+  </footer>
+
+  <!-- Script externe -->
+  <script src="js/script.js"></script>
+</body>
+</html>

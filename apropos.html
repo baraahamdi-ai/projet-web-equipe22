@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos - PowerLab</title>
+
+  <!-- Google Fonts (Oswald et Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome pour les icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Feuille de style externe -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- En-tête commun à toutes les pages -->
+  <header class="site-header">
+    <div class="logo">
+      <a href="index.html">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span>PowerLab</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html" class="actif">À propos</a></li>
+        <li><a href="services.html">Produits</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Notre histoire -->
+    <section class="section container">
+      <h1 class="section-titre">À propos de PowerLab</h1>
+      <p class="section-sous-titre">Une marque pensée par des passionnés de sport, pour ceux qui s'entraînent avec exigence.</p>
+
+      <div class="apropos-grille">
+        <article class="apropos-texte">
+          <h2>Notre histoire</h2>
+          <p>
+            <strong>PowerLab</strong> est né d'un constat simple : il est souvent difficile de trouver des compléments alimentaires
+            <em>clairs, bien dosés et adaptés</em> à sa progression sans tomber dans le marketing exagéré.
+          </p>
+          <p>
+            Notre équipe de trois étudiants passionnés par la musculation et le développement web a imaginé une boutique
+            spécialisée dans l'essentiel : protéines de qualité, créatine pure, boosters d'entraînement et accessoires durables.
+          </p>
+
+          <h3>Nos valeurs</h3>
+          <ol class="liste-valeurs">
+            <li><strong>Transparence :</strong> des compositions lisibles et des dosages clairement affichés.</li>
+            <li><strong>Qualité :</strong> une sélection rigoureuse de produits fiables et traçables.</li>
+            <li><strong>Proximité :</strong> un accompagnement simple pour aider chacun à choisir selon son objectif.</li>
+          </ol>
+        </article>
+
+        <!-- Encadré latéral (balise <aside> obligatoire dans le cahier des charges) -->
+        <aside class="aside-chiffres">
+          <h3>PowerLab en chiffres</h3>
+          <div class="chiffre-item">
+            <span class="chiffre-nombre">1 500+</span>
+            <p>Athlètes équipés</p>
+          </div>
+          <div class="chiffre-item">
+            <span class="chiffre-nombre">6</span>
+            <p>Produits essentiels</p>
+          </div>
+          <div class="chiffre-item">
+            <span class="chiffre-nombre">24–48h</span>
+            <p>Délai moyen de livraison</p>
+          </div>
+          <p class="aside-note">
+            <i class="fa-solid fa-shield-halved"></i>
+            Paiement à la livraison disponible partout en Tunisie.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Notre équipe (les 3 membres du groupe) -->
+    <!-- Notre équipe (avec icônes au lieu de photos) -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-titre">Notre équipe</h2>
+        <p class="section-sous-titre">Les trois membres derrière le projet PowerLab.</p>
+
+        <div class="grille-cartes">
+          <article class="carte carte-membre">
+            <div class="avatar-icone">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div class="carte-contenu">
+              <h3>Donya korbi</h3>
+              <p class="prix">Chef de projet</p>
+              <p>Coordination de l'équipe, intégration des pages Accueil et À propos, et validation du nom et de l'e-mail.</p>
+            </div>
+          </article>
+
+          <article class="carte carte-membre">
+            <div class="avatar-icone">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div class="carte-contenu">
+              <h3>Maram rtibi</h3>
+              <p class="prix">Catalogue &amp; Médias</p>
+              <p>Conception des pages Produits et Galerie, et validation du téléphone et de la date en JavaScript.</p>
+            </div>
+          </article>
+
+          <article class="carte carte-membre">
+            <div class="avatar-icone">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="carte-contenu">
+              <h3>Bara hamdi</h3>
+              <p class="prix">Contact &amp; JavaScript</p>
+              <p>Développement de la page Contact, de la FAQ et de la gestion dynamique du formulaire et du tableau.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  <!-- Pied de page commun à toutes les pages -->
+  <footer class="site-footer">
+    <div class="container grille-footer">
+      <div>
+        <h4>PowerLab</h4>
+        <p>Nutrition sportive et compléments pour la performance.</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="services.html">Produits</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@powerlab.tn">contact@powerlab.tn</a></p>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+21620000000">+216 20 000 000</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 PowerLab — Projet Web L2BC ESEN.</p>
+  </footer>
+
+  <!-- Script externe -->
+  <script src="js/script.js"></script>
+</body>
+</html>
