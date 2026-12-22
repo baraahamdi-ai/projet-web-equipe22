@@ -1,15 +1,10 @@
-/* =========================================================
-   SCRIPT PRINCIPAL - PROJET WEB POWERLAB
-   Validation du formulaire de contact + gestion du tableau
-   ========================================================= */
 
-// On attend que la page soit chargée avant d'attacher les événements
 const formulaire = document.getElementById("formContact");
 
 if (formulaire) {
   formulaire.addEventListener("submit", validerFormulaire);
 
-  // Vérification en temps réel optionnelle (pratique pour l'utilisateur)
+
   document.getElementById("nom").addEventListener("blur", verifierNom);
   document.getElementById("prenom").addEventListener("blur", verifierNom);
   document.getElementById("email").addEventListener("blur", verifierEmail);
@@ -18,9 +13,7 @@ if (formulaire) {
   document.getElementById("message").addEventListener("input", verifierMessage);
 }
 
-/* ---------------------------------------------------------
-   1. FONCTION UTILITAIRE POUR LE STYLE DES CHAMPS
-   --------------------------------------------------------- */
+
 function appliquerStyle(champ, estValide) {
   if (!champ) return;
   if (estValide) {
@@ -30,17 +23,14 @@ function appliquerStyle(champ, estValide) {
   }
 }
 
-/* ---------------------------------------------------------
-   2. VÉRIFICATION DU NOM ET DU PRÉNOM
-   Règle : non vides, lettres uniquement, au moins 3 caractères
-   --------------------------------------------------------- */
+
 function verifierNom() {
   const champNom = document.getElementById("nom");
   const champPrenom = document.getElementById("prenom");
   const erreurNom = document.getElementById("erreurNom");
   const erreurPrenom = document.getElementById("erreurPrenom");
 
-  // Autorise les lettres (avec accents), espaces et tirets
+ 
   const regexLettres = /^[A-Za-zÀ-ÿ\s-]+$/;
   let valide = true;
 
@@ -67,10 +57,7 @@ function verifierNom() {
   return valide;
 }
 
-/* ---------------------------------------------------------
-   3. VÉRIFICATION DE L'E-MAIL
-   Règle : contient @ et un point après (ex: nom@site.com)
-   --------------------------------------------------------- */
+
 function verifierEmail() {
   const champEmail = document.getElementById("email");
   const erreur = document.getElementById("erreurEmail");
@@ -95,10 +82,7 @@ function verifierEmail() {
   return true;
 }
 
-/* ---------------------------------------------------------
-   4. VÉRIFICATION DU TÉLÉPHONE
-   Règle : exactement 8 chiffres
-   --------------------------------------------------------- */
+
 function verifierTelephone() {
   const champTel = document.getElementById("telephone");
   const erreur = document.getElementById("erreurTelephone");
@@ -116,10 +100,7 @@ function verifierTelephone() {
   return true;
 }
 
-/* ---------------------------------------------------------
-   5. VÉRIFICATION DE LA DATE DE NAISSANCE
-   Règle : remplie et non située dans le futur
-   --------------------------------------------------------- */
+
 function verifierDate() {
   const champDate = document.getElementById("date");
   const erreur = document.getElementById("erreurDate");
@@ -145,10 +126,7 @@ function verifierDate() {
   return true;
 }
 
-/* ---------------------------------------------------------
-   6. VÉRIFICATION DU GENRE (boutons radio)
-   Règle : un bouton radio doit être coché
-   --------------------------------------------------------- */
+
 function verifierGenre() {
   const choix = document.getElementsByName("genre");
   const erreur = document.getElementById("erreurGenre");
@@ -164,10 +142,7 @@ function verifierGenre() {
   return false;
 }
 
-/* ---------------------------------------------------------
-   7. VÉRIFICATION DES CENTRES D'INTÉRÊT (cases à cocher)
-   Règle : au moins une case cochée
-   --------------------------------------------------------- */
+
 function verifierInterets() {
   const cases = document.getElementsByName("interets");
   const erreur = document.getElementById("erreurInterets");
@@ -183,10 +158,7 @@ function verifierInterets() {
   return false;
 }
 
-/* ---------------------------------------------------------
-   8. VÉRIFICATION DU MESSAGE
-   Règle : entre 10 et 300 caractères
-   --------------------------------------------------------- */
+
 function verifierMessage() {
   const champMessage = document.getElementById("message");
   const erreur = document.getElementById("erreurMessage");
@@ -203,10 +175,6 @@ function verifierMessage() {
   return true;
 }
 
-/* ---------------------------------------------------------
-   9. VALIDATION GLOBALE DU FORMULAIRE
-   Utilise & (et non &&) pour exécuter toutes les vérifications
-   --------------------------------------------------------- */
 function validerFormulaire(event) {
   event.preventDefault();
 
@@ -225,9 +193,7 @@ function validerFormulaire(event) {
   }
 }
 
-/* ---------------------------------------------------------
-   10. AFFICHAGE DES DONNÉES DANS LE TABLEAU
-   --------------------------------------------------------- */
+
 function afficherDansTableau() {
   const corpsTableau = document.getElementById("tableResultats");
   const ligne = corpsTableau.insertRow(-1);
@@ -239,7 +205,7 @@ function afficherDansTableau() {
   const date = document.getElementById("date").value;
   const message = document.getElementById("message").value.trim();
 
-  // Récupération du genre sélectionné
+ 
   let genre = "";
   const radios = document.getElementsByName("genre");
   for (let i = 0; i < radios.length; i++) {
@@ -249,7 +215,6 @@ function afficherDansTableau() {
     }
   }
 
-  // Récupération des centres d'intérêt cochés
   const interetsChoisis = [];
   const checkboxes = document.getElementsByName("interets");
   for (let i = 0; i < checkboxes.length; i++) {
@@ -258,7 +223,7 @@ function afficherDansTableau() {
     }
   }
 
-  // Insertion d'une cellule par champ
+  
   ligne.insertCell(0).textContent = nom + " " + prenom;
   ligne.insertCell(1).textContent = email;
   ligne.insertCell(2).textContent = tel;
@@ -267,7 +232,7 @@ function afficherDansTableau() {
   ligne.insertCell(5).textContent = interetsChoisis.join(", ");
   ligne.insertCell(6).textContent = message;
 
-  // Cellule avec le bouton Supprimer
+
   const celluleAction = ligne.insertCell(7);
   const btnSupprimer = document.createElement("button");
   btnSupprimer.type = "button";
@@ -277,13 +242,11 @@ function afficherDansTableau() {
   celluleAction.appendChild(btnSupprimer);
 }
 
-/* ---------------------------------------------------------
-   11. REMISE À ZÉRO DU FORMULAIRE
-   --------------------------------------------------------- */
+
 function viderFormulaire() {
   formulaire.reset();
 
-  // Réinitialise les bordures des champs
+
   const ids = ["nom", "prenom", "email", "telephone", "date", "message"];
   for (let i = 0; i < ids.length; i++) {
     const champ = document.getElementById(ids[i]);
@@ -293,9 +256,7 @@ function viderFormulaire() {
   }
 }
 
-/* ---------------------------------------------------------
-   12. SUPPRESSION D'UNE LIGNE DU TABLEAU
-   --------------------------------------------------------- */
+
 function supprimerLigne(event) {
   const bouton = event.target;
   const ligne = bouton.closest("tr");
